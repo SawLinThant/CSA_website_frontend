@@ -1,6 +1,6 @@
 {
   "node": {
-    "60aeb26604b9a1ce1a583f41bcef08d1cc4715eebd": {
+    "6013ad01aa191e32086b5639bcac39d253c8c0c659": {
       "workers": {
         "app/[locale]/farmer/products/page": {
           "moduleId": 60278,
@@ -12,7 +12,7 @@
       "exportedName": "deleteProductAction",
       "filename": "src/features/farmer/actions/productActions.ts"
     },
-    "6044ee6073e541eaa6b14e71a1cf83bb033ae7726b": {
+    "6075bca5a69599555c12a6bda9256a9c810b36eeeb": {
       "workers": {
         "app/[locale]/farmer/products/page": {
           "moduleId": 60278,
@@ -24,7 +24,7 @@
       "exportedName": "createProductJsonAction",
       "filename": "src/features/farmer/actions/productActions.ts"
     },
-    "60f40c8d209de11070959255d2156ba1f50ced44ef": {
+    "60aca8d462ab879f2dafc7622855a0fb0a7da210aa": {
       "workers": {
         "app/[locale]/farmer/products/page": {
           "moduleId": 60278,
@@ -36,7 +36,7 @@
       "exportedName": "createProductUploadAction",
       "filename": "src/features/farmer/actions/productActions.ts"
     },
-    "701e3b4ef25f0312e3d22a7da886ea9737037970a2": {
+    "7008282812b62d8c555e5835ce53bf0f4eca47705a": {
       "workers": {
         "app/[locale]/farmer/products/page": {
           "moduleId": 60278,
@@ -48,7 +48,7 @@
       "exportedName": "updateProductJsonAction",
       "filename": "src/features/farmer/actions/productActions.ts"
     },
-    "70dd1343449cac36fcde882576d5bdc4f6b20fef20": {
+    "70be16053a6d7a21634562994e7267cd5eee514c8f": {
       "workers": {
         "app/[locale]/farmer/products/page": {
           "moduleId": 60278,

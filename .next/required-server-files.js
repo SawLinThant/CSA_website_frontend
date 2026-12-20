@@ -66,10 +66,6 @@ self.__SERVER_FILES_MANIFEST={
       "remotePatterns": [
         {
           "protocol": "https",
-          "hostname": "hyttogquyukmgowygxfe.supabase.co"
-        },
-        {
-          "protocol": "https",
           "hostname": "images.unsplash.com"
         },
         {

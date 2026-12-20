@@ -1,6 +1,6 @@
 {
   "node": {
-    "606f74506bcc12bc2e6eba7d8eaa361a0dac6b84c0": {
+    "600ea6503c450a1490aaa49c1a342414915d2e6e4e": {
       "workers": {
         "app/[locale]/customer/profile/page": {
           "moduleId": 40620,
@@ -12,7 +12,7 @@
       "exportedName": "deleteCustomerAddressAction",
       "filename": "src/features/customerProfile/actions/profileActions.ts"
     },
-    "60b77883f4971ac72f6f9cd2a0c944202b9ff92734": {
+    "60b196a4ec497ac1d8e5e9932b2c34694b5c618b5c": {
       "workers": {
         "app/[locale]/customer/profile/page": {
           "moduleId": 40620,
@@ -24,7 +24,7 @@
       "exportedName": "saveCustomerAddressAction",
       "filename": "src/features/customerProfile/actions/profileActions.ts"
     },
-    "60bb403c4e87b2bf45a8dfe67e3799517f7333f08c": {
+    "60519ed698d8c7511ac4c76bf9af65e0889bdc7a1e": {
       "workers": {
         "app/[locale]/customer/profile/page": {
           "moduleId": 40620,
@@ -36,7 +36,7 @@
       "exportedName": "setDefaultCustomerAddressAction",
       "filename": "src/features/customerProfile/actions/profileActions.ts"
     },
-    "60e8e2d0e77c5fa418696ec1ec96887d7a16c052a1": {
+    "605d2096dadb2ff311a2e891648eff5f7bf9624c5a": {
       "workers": {
         "app/[locale]/customer/profile/page": {
           "moduleId": 40620,

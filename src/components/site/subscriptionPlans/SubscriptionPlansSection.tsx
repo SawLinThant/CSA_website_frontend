@@ -19,19 +19,19 @@ const PLANS: readonly {
     id: "vegetable",
     variant: "white",
     badge: "active",
-    image: "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/boxes/plan1.png",
+    image: "/images/subscriptions/organic-vegetables.svg",
   },
   {
     id: "fruit",
     variant: "mint",
     badge: "active",
-    image: "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/boxes/plan2.png",
+    image: "/images/subscriptions/fresh-fruits.svg",
   },
   {
     id: "seasonal",
     variant: "peach",
     badge: "popular",
-    image: "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/boxes/plan3.png",
+    image: "/images/subscriptions/seasonal-grains.svg",
   },
 ];
 

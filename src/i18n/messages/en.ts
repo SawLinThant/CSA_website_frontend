@@ -158,72 +158,54 @@ export const enMessages = {
         name: "U Aung Min",
         farm: "Golden Paddy Farm",
         location: "Mandalay",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f1.jpg",
       },
       {
         id: "2",
         name: "Daw Su Su Aye",
         farm: "Shwe Farm",
         location: "Bago",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f2.jpg",
       },
       {
         id: "3",
         name: "U Than Oo",
         farm: "Ayeyar Harvest Farm",
         location: "Pathein",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f3.jpg",
       },
       {
         id: "4",
         name: "Ko Kyaw Lin",
         farm: "Green Delta Farm",
         location: "Taunggyi",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f4.jpg",
       },
       {
         id: "5",
         name: "U Nay Lin",
         farm: "Thanlwin Valley Farm",
         location: "Pyay",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f6.jpg",
       },
       {
         id: "6",
         name: "Ma Hla Myint",
         farm: "Sunrise Farm",
         location: "Myitkyina",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f5.jpg",
       },
       {
         id: "7",
         name: "Ko Min Khant",
         farm: "Myitta Organic Farm",
         location: "Monywa",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f7.jpg",
       },
       {
         id: "8",
         name: "U Zaw Tun",
         farm: "Pyone Pyae Farm",
         location: "Magway",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f9.jpg",
       },
       {
         id: "9",
         name: "Ma Thandar Win",
         farm: "Hnin Si Farm",
         location: "Hpa-An",
-        imageUrl:
-          "https://hyttogquyukmgowygxfe.supabase.co/storage/v1/object/public/csa_storage/users/f8.jpg",
       },
     ],
   },

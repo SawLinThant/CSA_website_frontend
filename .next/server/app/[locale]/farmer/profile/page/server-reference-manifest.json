@@ -1,6 +1,6 @@
 {
   "node": {
-    "60a2cbf5638a52ab988e7edaaa565dd07ca9f5a14d": {
+    "6080ea452cd8ea50233bd3ab62fb77499bb99fce68": {
       "workers": {
         "app/[locale]/farmer/profile/page": {
           "moduleId": 86749,
