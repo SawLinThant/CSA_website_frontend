@@ -1,5 +1,27 @@
 import type { NextConfig } from "next";
 
+function backendUploadPattern() {
+  const apiBaseUrl = process.env.API_BASE_URL;
+  if (!apiBaseUrl) return [];
+
+  try {
+    const url = new URL(apiBaseUrl);
+    const protocol = url.protocol.replace(":", "");
+    if (protocol !== "http" && protocol !== "https") return [];
+
+    return [
+      {
+        protocol: protocol as "http" | "https",
+        hostname: url.hostname,
+        ...(url.port ? { port: url.port } : {}),
+        pathname: "/upload/**",
+      },
+    ];
+  } catch {
+    return [];
+  }
+}
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   experimental: {
@@ -32,6 +54,7 @@ const nextConfig: NextConfig = {
         port: "4000",
         pathname: "/upload/**",
       },
+      ...backendUploadPattern(),
     ],
   },
   async headers() {

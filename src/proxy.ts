@@ -1,6 +1,7 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 import { defaultLocale, isLocale } from "./i18n/config";
+import { env } from "./lib/server/env";
 
 const PUBLIC_FILE = /\.[^/]+$/;
 
@@ -8,29 +9,27 @@ const ACCESS_MAX_AGE = 60 * 15;
 const REFRESH_SKEW_SECONDS = 60;
 
 function envAccessName() {
-  return process.env.AUTH_ACCESS_TOKEN_COOKIE_NAME ?? "accessToken";
+  return env.AUTH_ACCESS_TOKEN_COOKIE_NAME;
 }
 
 function envRefreshName() {
-  return process.env.AUTH_REFRESH_TOKEN_COOKIE_NAME ?? "refreshToken";
+  return env.AUTH_REFRESH_TOKEN_COOKIE_NAME;
 }
 
 function envRememberMeName() {
-  return process.env.AUTH_REMEMBER_ME_COOKIE_NAME ?? "rememberMe";
+  return env.AUTH_REMEMBER_ME_COOKIE_NAME;
 }
 
 function apiBaseUrl() {
-  return process.env.API_BASE_URL ?? "http://localhost:4000";
+  return env.API_BASE_URL;
 }
 
 function cookieSecure() {
-  return process.env.NODE_ENV === "production";
+  return env.NODE_ENV === "production";
 }
 
 function cookieSameSite(): "lax" | "strict" | "none" {
-  const v = process.env.COOKIE_SAMESITE;
-  if (v === "strict" || v === "none" || v === "lax") return v;
-  return "lax";
+  return env.COOKIE_SAMESITE;
 }
 
 function jwtExpSeconds(token: string): number | null {
@@ -84,7 +83,7 @@ function createNonce(): string {
 function buildCsp(nonce: string): string {
   return [
     "default-src 'self'",
-    "img-src 'self' data: https: http://localhost:4000 http://127.0.0.1:4000",
+    `img-src ${[...new Set(["'self'", "data:", "https:", new URL(env.API_BASE_URL).origin, "http://localhost:4000", "http://127.0.0.1:4000"])].join(" ")}`,
     "style-src 'self' 'unsafe-inline'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'`,
     "connect-src 'self' https: http:",
