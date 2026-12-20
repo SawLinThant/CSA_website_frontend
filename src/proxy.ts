@@ -84,7 +84,7 @@ function createNonce(): string {
 function buildCsp(nonce: string): string {
   return [
     "default-src 'self'",
-    "img-src 'self' data: https:",
+    "img-src 'self' data: https: http://localhost:4000 http://127.0.0.1:4000",
     "style-src 'self' 'unsafe-inline'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'`,
     "connect-src 'self' https: http:",
