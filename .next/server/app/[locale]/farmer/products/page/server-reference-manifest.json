@@ -1,0 +1,65 @@
+{
+  "node": {
+    "60aeb26604b9a1ce1a583f41bcef08d1cc4715eebd": {
+      "workers": {
+        "app/[locale]/farmer/products/page": {
+          "moduleId": 60278,
+          "async": false,
+          "exportedName": "deleteProductAction",
+          "filename": "src/features/farmer/actions/productActions.ts"
+        }
+      },
+      "exportedName": "deleteProductAction",
+      "filename": "src/features/farmer/actions/productActions.ts"
+    },
+    "6044ee6073e541eaa6b14e71a1cf83bb033ae7726b": {
+      "workers": {
+        "app/[locale]/farmer/products/page": {
+          "moduleId": 60278,
+          "async": false,
+          "exportedName": "createProductJsonAction",
+          "filename": "src/features/farmer/actions/productActions.ts"
+        }
+      },
+      "exportedName": "createProductJsonAction",
+      "filename": "src/features/farmer/actions/productActions.ts"
+    },
+    "60f40c8d209de11070959255d2156ba1f50ced44ef": {
+      "workers": {
+        "app/[locale]/farmer/products/page": {
+          "moduleId": 60278,
+          "async": false,
+          "exportedName": "createProductUploadAction",
+          "filename": "src/features/farmer/actions/productActions.ts"
+        }
+      },
+      "exportedName": "createProductUploadAction",
+      "filename": "src/features/farmer/actions/productActions.ts"
+    },
+    "701e3b4ef25f0312e3d22a7da886ea9737037970a2": {
+      "workers": {
+        "app/[locale]/farmer/products/page": {
+          "moduleId": 60278,
+          "async": false,
+          "exportedName": "updateProductJsonAction",
+          "filename": "src/features/farmer/actions/productActions.ts"
+        }
+      },
+      "exportedName": "updateProductJsonAction",
+      "filename": "src/features/farmer/actions/productActions.ts"
+    },
+    "70dd1343449cac36fcde882576d5bdc4f6b20fef20": {
+      "workers": {
+        "app/[locale]/farmer/products/page": {
+          "moduleId": 60278,
+          "async": false,
+          "exportedName": "updateProductUploadAction",
+          "filename": "src/features/farmer/actions/productActions.ts"
+        }
+      },
+      "exportedName": "updateProductUploadAction",
+      "filename": "src/features/farmer/actions/productActions.ts"
+    }
+  },
+  "edge": {}
+}

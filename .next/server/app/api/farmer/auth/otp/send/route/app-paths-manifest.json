@@ -1,0 +1,3 @@
+{
+  "/api/farmer/auth/otp/send/route": "app/api/farmer/auth/otp/send/route.js"
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "60a2cbf5638a52ab988e7edaaa565dd07ca9f5a14d": {
+      "workers": {
+        "app/[locale]/farmer/profile/page": {
+          "moduleId": 86749,
+          "async": false,
+          "exportedName": "updateFarmerProfileAction",
+          "filename": "src/features/farmer/actions/profileActions.ts"
+        }
+      },
+      "exportedName": "updateFarmerProfileAction",
+      "filename": "src/features/farmer/actions/profileActions.ts"
+    }
+  },
+  "edge": {}
+}

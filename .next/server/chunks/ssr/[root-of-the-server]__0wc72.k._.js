@@ -1,0 +1,3 @@
+module.exports=[93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},10585,a=>{a.v("/_next/static/media/favicon.0x3dzn~oxb6tn.ico"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))},68611,a=>{"use strict";let b={src:a.i(10585).default,width:256,height:256};a.s(["default",0,b])},85767,a=>{"use strict";a.i(70396);var b=a.i(73727),c=a.i(23109);async function d({params:a}){let{locale:e}=await a;(0,c.isLocale)(e)||(0,b.redirect)("/en/farmer/login"),(0,b.redirect)((0,c.withLocalePath)(e,"/farmer/login"))}a.s(["default",0,d])},39225,a=>{a.n(a.i(85767))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0wc72.k._.js.map

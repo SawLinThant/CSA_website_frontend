@@ -1,0 +1,29 @@
+{
+  "node": {
+    "609784e4a851bc5fdc710e98b3735899170777c0c2": {
+      "workers": {
+        "app/[locale]/farmer/harvests/[harvestId]/edit/page": {
+          "moduleId": 84500,
+          "async": false,
+          "exportedName": "createHarvestAction",
+          "filename": "src/features/farmer/actions/harvestActions.ts"
+        }
+      },
+      "exportedName": "createHarvestAction",
+      "filename": "src/features/farmer/actions/harvestActions.ts"
+    },
+    "70c73cb6fe7f2650021434200bcb136e254a00d98b": {
+      "workers": {
+        "app/[locale]/farmer/harvests/[harvestId]/edit/page": {
+          "moduleId": 84500,
+          "async": false,
+          "exportedName": "updateHarvestAction",
+          "filename": "src/features/farmer/actions/harvestActions.ts"
+        }
+      },
+      "exportedName": "updateHarvestAction",
+      "filename": "src/features/farmer/actions/harvestActions.ts"
+    }
+  },
+  "edge": {}
+}

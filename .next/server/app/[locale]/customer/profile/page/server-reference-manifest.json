@@ -1,0 +1,53 @@
+{
+  "node": {
+    "606f74506bcc12bc2e6eba7d8eaa361a0dac6b84c0": {
+      "workers": {
+        "app/[locale]/customer/profile/page": {
+          "moduleId": 40620,
+          "async": false,
+          "exportedName": "deleteCustomerAddressAction",
+          "filename": "src/features/customerProfile/actions/profileActions.ts"
+        }
+      },
+      "exportedName": "deleteCustomerAddressAction",
+      "filename": "src/features/customerProfile/actions/profileActions.ts"
+    },
+    "60b77883f4971ac72f6f9cd2a0c944202b9ff92734": {
+      "workers": {
+        "app/[locale]/customer/profile/page": {
+          "moduleId": 40620,
+          "async": false,
+          "exportedName": "saveCustomerAddressAction",
+          "filename": "src/features/customerProfile/actions/profileActions.ts"
+        }
+      },
+      "exportedName": "saveCustomerAddressAction",
+      "filename": "src/features/customerProfile/actions/profileActions.ts"
+    },
+    "60bb403c4e87b2bf45a8dfe67e3799517f7333f08c": {
+      "workers": {
+        "app/[locale]/customer/profile/page": {
+          "moduleId": 40620,
+          "async": false,
+          "exportedName": "setDefaultCustomerAddressAction",
+          "filename": "src/features/customerProfile/actions/profileActions.ts"
+        }
+      },
+      "exportedName": "setDefaultCustomerAddressAction",
+      "filename": "src/features/customerProfile/actions/profileActions.ts"
+    },
+    "60e8e2d0e77c5fa418696ec1ec96887d7a16c052a1": {
+      "workers": {
+        "app/[locale]/customer/profile/page": {
+          "moduleId": 40620,
+          "async": false,
+          "exportedName": "updateCustomerProfileAction",
+          "filename": "src/features/customerProfile/actions/profileActions.ts"
+        }
+      },
+      "exportedName": "updateCustomerProfileAction",
+      "filename": "src/features/customerProfile/actions/profileActions.ts"
+    }
+  },
+  "edge": {}
+}
